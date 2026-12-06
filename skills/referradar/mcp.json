@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "referradar": {
+      "type": "http",
+      "url": "https://referradar.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${REFERRADAR_API_KEY}"
+      }
+    }
+  }
+}

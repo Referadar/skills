@@ -1,0 +1,19 @@
+{
+  "name": "referradar",
+  "description": "Routes link-building requests to the right Referradar MCP tool and workflow. Use when the user asks which backlink opportunities to pursue, whether a directory or paid listing is worth its price, how to plan links for a site they own, or wants to review a tracker, mark a link acquired, or report a stale price or URL. Referradar is a free backlink opportunity library with a paid analysis and tracking layer for SaaS and developer products. Not for buying links, PBNs, link exchanges, ranking guarantees, generic SEO audits, keyword research, content writing, or scraping.",
+  "version": "1.2.0",
+  "author": {
+    "name": "Referradar",
+    "url": "https://referradar.app"
+  },
+  "homepage": "https://referradar.app/mcp",
+  "repository": "https://github.com/Referadar/skills",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "backlinks",
+    "seo",
+    "link-building",
+    "mcp",
+    "referradar"
+  ]
+}
