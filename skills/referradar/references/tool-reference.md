@@ -71,7 +71,7 @@ failure, while authentication and quota failures are HTTP 401/403/429.
 - **Profile minimum:** `analysis`
 - **Access:** read; no confirmation
 - **Key inputs:** `project_id`, `limit` (1-50, default 15)
-- **Returns:** `{ project: { id, domain, name }, items }`. Items include match score, effort, reason, gap flags, verification evidence and submission URL; already-owned resources are excluded. Items do not carry price or requirements; call `get_resource` for those before quoting a price.
+- **Returns:** `{ project: { id, domain, name }, items }`. Items are sorted by `worth` (0-100) and include `odds` (0-1), `scoreReasons`, `basedOn` (`observed` or `heuristic`), match score, effort, reason, gap flags, verification evidence and submission URL; already-owned resources are excluded. Items do not carry price or requirements; call `get_resource` for those before quoting a price.
 - **Fails:** `Project not found`; missing scope.
 
 ## `list_opportunities`

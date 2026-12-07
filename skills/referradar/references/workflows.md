@@ -70,7 +70,7 @@ counts against the plan quota. Paid listings are never presented as free.
    three actions.
 5. Checklist items do not carry price or requirements. For each shortlisted
    action, call `get_resource` on its slug when price or eligibility matters,
-   then report match score, effort, price with check date, evidence,
+   then report worth, odds with `basedOn`, match score, effort, price with check date, evidence,
    requirements and the exact submission step. Those calls consume quota; fetch
    only the three you will present.
 6. Ask which actions to track. After explicit confirmation, call
